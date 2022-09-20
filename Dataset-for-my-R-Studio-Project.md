@@ -1,0 +1,1 @@
+Hello everyone, here is where I would be updating my progress to the Project for MAT 327! Below is a link to access the Dataset I will be using on R-Studio Project: https://sites.google.com/view/mat327/data-set.
