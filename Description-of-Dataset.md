@@ -1,4 +1,4 @@
-(You can also view the information here: https://sites.google.com/view/mat327/data-set/description-of-dataset?authuser=0)
+(You can also view this page by clicking here: https://sites.google.com/view/mat327/data-set/description-of-dataset?authuser=0)
 
 With all of the rhetoric surrounding those economically disadvantaged, I seek to explore in this project if some of the claims are as feasible as they seem. For instance, many sources show that those economically disadvantaged face a higher rate of being incarcerated. Other sources show that these same economically disadvantaged individuals also tend to have lower access to healthy food options and often live in food deserts with dollar stores. In this research I want to use data from the City of New York to see if indicators associated with being economically disadvantaged are somehow intertwined and if they are accurate predictors of one another. 
 
