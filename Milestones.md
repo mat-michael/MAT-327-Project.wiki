@@ -4,6 +4,8 @@ Milestone 5: Please find my Milestone 5 written portion here, https://sites.goog
 
 Milestone 6: Please find my Milestone 6 written portion here, https://sites.google.com/view/mat327/milestones/milestone-6?authuser=0.
 
-Milestone 7: Please find my Milestone 7, written portion here, https://sites.google.com/view/mat327/milestones/milestone-7 (in progress) 
+Milestone 7: Please find my Milestone 7, written portion here, https://sites.google.com/view/mat327/milestones/milestone-7.
 
-(Last updated December 2 2022)
+Milestone 8: Please find my Milestone 8, written portion here, https://sites.google.com/view/mat327/milestones/milestone-8. (in progress)
+
+(Last updated December 3 2022)
