@@ -10,6 +10,6 @@ Milestone 8: Please find my Milestone 8, written portion here, https://sites.goo
 
 Milestone 9: Please find my Milestone 9, written portion here, https://sites.google.com/view/mat327/milestones/milestone-9. 
 
-Presentation: (Being worked on)
+Presentation: https://sites.google.com/view/mat327/presentation-findings (Being worked on)
 
 (Last updated December 11 2022)
