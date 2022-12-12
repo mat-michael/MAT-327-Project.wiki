@@ -8,7 +8,7 @@ Milestone 7: Please find my Milestone 7, written portion here, https://sites.goo
 
 Milestone 8: Please find my Milestone 8, written portion here, https://sites.google.com/view/mat327/milestones/milestone-8. 
 
-Milestone 9: Please find my Milestone 9, written portion here, https://sites.google.com/view/mat327/milestones/milestone-9. (Being worked on)
+Milestone 9: Please find my Milestone 9, written portion here, https://sites.google.com/view/mat327/milestones/milestone-9. 
 
 Presentation: (Being worked on)
 
